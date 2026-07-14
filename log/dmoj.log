@@ -1,0 +1,673 @@
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 59, in render
+    return mark_safe(self._process_template(self.template.render, context, request))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 105, in _process_template
+    return handler(context)
+           ^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/dmoj/online-judge/templates/home.html", line 1, in top-level template code
+    {% extends "blog/list.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/online-judge/templates/blog/list.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/dmoj/online-judge/templates/base.html", line 35, in top-level template code
+    {% compress css %}
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 83, in _compress_normal
+    return self._compress(kind, mode, name, caller, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 89, in _compress
+    return self.render_compressed(context, kind, mode, name, forced=forced)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 118, in render_compressed
+    compressor = self.get_compressor(context, kind, log, verbosity)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 40, in get_compressor
+    cls = self.compressor_cls(kind)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 37, in compressor_cls
+    return get_class(self.compressors.get(kind), exception=ImproperlyConfigured)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/__init__.py", line 15, in get_class
+    return getattr(__import__(mod_name, {}, {}, [str("")]), class_name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/css.py", line 1, in <module>
+    from compressor.base import Compressor, SOURCE_HUNK, SOURCE_FILE
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/base.py", line 21, in <module>
+    from compressor.utils import get_class, get_mod_func, staticfiles
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/staticfiles.py", line 11, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: When using Django Compressor together with staticfiles, please add 'compressor.finders.CompressorFinder' to the STATICFILES_FINDERS setting.
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 59, in render
+    return mark_safe(self._process_template(self.template.render, context, request))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 105, in _process_template
+    return handler(context)
+           ^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/dmoj/online-judge/templates/home.html", line 1, in top-level template code
+    {% extends "blog/list.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/online-judge/templates/blog/list.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/dmoj/online-judge/templates/base.html", line 35, in top-level template code
+    {% compress css %}
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 83, in _compress_normal
+    return self._compress(kind, mode, name, caller, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 89, in _compress
+    return self.render_compressed(context, kind, mode, name, forced=forced)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 118, in render_compressed
+    compressor = self.get_compressor(context, kind, log, verbosity)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 40, in get_compressor
+    cls = self.compressor_cls(kind)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 37, in compressor_cls
+    return get_class(self.compressors.get(kind), exception=ImproperlyConfigured)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/__init__.py", line 15, in get_class
+    return getattr(__import__(mod_name, {}, {}, [str("")]), class_name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/css.py", line 1, in <module>
+    from compressor.base import Compressor, SOURCE_HUNK, SOURCE_FILE
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/base.py", line 21, in <module>
+    from compressor.utils import get_class, get_mod_func, staticfiles
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/staticfiles.py", line 11, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: When using Django Compressor together with staticfiles, please add 'compressor.finders.CompressorFinder' to the STATICFILES_FINDERS setting.
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 59, in render
+    return mark_safe(self._process_template(self.template.render, context, request))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 105, in _process_template
+    return handler(context)
+           ^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/dmoj/online-judge/templates/home.html", line 1, in top-level template code
+    {% extends "blog/list.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/online-judge/templates/blog/list.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/dmoj/online-judge/templates/base.html", line 35, in top-level template code
+    {% compress css %}
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 83, in _compress_normal
+    return self._compress(kind, mode, name, caller, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 89, in _compress
+    return self.render_compressed(context, kind, mode, name, forced=forced)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 118, in render_compressed
+    compressor = self.get_compressor(context, kind, log, verbosity)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 40, in get_compressor
+    cls = self.compressor_cls(kind)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 37, in compressor_cls
+    return get_class(self.compressors.get(kind), exception=ImproperlyConfigured)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/__init__.py", line 15, in get_class
+    return getattr(__import__(mod_name, {}, {}, [str("")]), class_name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/css.py", line 1, in <module>
+    from compressor.base import Compressor, SOURCE_HUNK, SOURCE_FILE
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/base.py", line 21, in <module>
+    from compressor.utils import get_class, get_mod_func, staticfiles
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/staticfiles.py", line 11, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: When using Django Compressor together with staticfiles, please add 'compressor.finders.CompressorFinder' to the STATICFILES_FINDERS setting.
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 59, in render
+    return mark_safe(self._process_template(self.template.render, context, request))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 105, in _process_template
+    return handler(context)
+           ^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/dmoj/online-judge/templates/home.html", line 1, in top-level template code
+    {% extends "blog/list.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/online-judge/templates/blog/list.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/dmoj/online-judge/templates/base.html", line 35, in top-level template code
+    {% compress css %}
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 83, in _compress_normal
+    return self._compress(kind, mode, name, caller, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 89, in _compress
+    return self.render_compressed(context, kind, mode, name, forced=forced)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 118, in render_compressed
+    compressor = self.get_compressor(context, kind, log, verbosity)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 40, in get_compressor
+    cls = self.compressor_cls(kind)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 37, in compressor_cls
+    return get_class(self.compressors.get(kind), exception=ImproperlyConfigured)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/__init__.py", line 15, in get_class
+    return getattr(__import__(mod_name, {}, {}, [str("")]), class_name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/css.py", line 1, in <module>
+    from compressor.base import Compressor, SOURCE_HUNK, SOURCE_FILE
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/base.py", line 21, in <module>
+    from compressor.utils import get_class, get_mod_func, staticfiles
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/staticfiles.py", line 11, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: When using Django Compressor together with staticfiles, please add 'compressor.finders.CompressorFinder' to the STATICFILES_FINDERS setting.
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 59, in render
+    return mark_safe(self._process_template(self.template.render, context, request))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 105, in _process_template
+    return handler(context)
+           ^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/dmoj/online-judge/templates/home.html", line 1, in top-level template code
+    {% extends "blog/list.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/online-judge/templates/blog/list.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/dmoj/online-judge/templates/base.html", line 35, in top-level template code
+    {% compress css %}
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 83, in _compress_normal
+    return self._compress(kind, mode, name, caller, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 89, in _compress
+    return self.render_compressed(context, kind, mode, name, forced=forced)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 118, in render_compressed
+    compressor = self.get_compressor(context, kind, log, verbosity)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 40, in get_compressor
+    cls = self.compressor_cls(kind)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 37, in compressor_cls
+    return get_class(self.compressors.get(kind), exception=ImproperlyConfigured)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/__init__.py", line 15, in get_class
+    return getattr(__import__(mod_name, {}, {}, [str("")]), class_name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/css.py", line 1, in <module>
+    from compressor.base import Compressor, SOURCE_HUNK, SOURCE_FILE
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/base.py", line 21, in <module>
+    from compressor.utils import get_class, get_mod_func, staticfiles
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/staticfiles.py", line 11, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: When using Django Compressor together with staticfiles, please add 'compressor.finders.CompressorFinder' to the STATICFILES_FINDERS setting.
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 59, in render
+    return mark_safe(self._process_template(self.template.render, context, request))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 105, in _process_template
+    return handler(context)
+           ^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/dmoj/online-judge/templates/home.html", line 1, in top-level template code
+    {% extends "blog/list.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/online-judge/templates/blog/list.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/dmoj/online-judge/templates/base.html", line 35, in top-level template code
+    {% compress css %}
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 83, in _compress_normal
+    return self._compress(kind, mode, name, caller, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 89, in _compress
+    return self.render_compressed(context, kind, mode, name, forced=forced)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 118, in render_compressed
+    compressor = self.get_compressor(context, kind, log, verbosity)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 40, in get_compressor
+    cls = self.compressor_cls(kind)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 37, in compressor_cls
+    return get_class(self.compressors.get(kind), exception=ImproperlyConfigured)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/__init__.py", line 15, in get_class
+    return getattr(__import__(mod_name, {}, {}, [str("")]), class_name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/css.py", line 1, in <module>
+    from compressor.base import Compressor, SOURCE_HUNK, SOURCE_FILE
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/base.py", line 21, in <module>
+    from compressor.utils import get_class, get_mod_func, staticfiles
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/staticfiles.py", line 11, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: When using Django Compressor together with staticfiles, please add 'compressor.finders.CompressorFinder' to the STATICFILES_FINDERS setting.
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 59, in render
+    return mark_safe(self._process_template(self.template.render, context, request))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 105, in _process_template
+    return handler(context)
+           ^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/dmoj/online-judge/templates/home.html", line 1, in top-level template code
+    {% extends "blog/list.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/online-judge/templates/blog/list.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/dmoj/online-judge/templates/base.html", line 35, in top-level template code
+    {% compress css %}
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 83, in _compress_normal
+    return self._compress(kind, mode, name, caller, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 89, in _compress
+    return self.render_compressed(context, kind, mode, name, forced=forced)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 118, in render_compressed
+    compressor = self.get_compressor(context, kind, log, verbosity)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 40, in get_compressor
+    cls = self.compressor_cls(kind)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 37, in compressor_cls
+    return get_class(self.compressors.get(kind), exception=ImproperlyConfigured)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/__init__.py", line 15, in get_class
+    return getattr(__import__(mod_name, {}, {}, [str("")]), class_name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/css.py", line 1, in <module>
+    from compressor.base import Compressor, SOURCE_HUNK, SOURCE_FILE
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/base.py", line 21, in <module>
+    from compressor.utils import get_class, get_mod_func, staticfiles
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/staticfiles.py", line 11, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: When using Django Compressor together with staticfiles, please add 'compressor.finders.CompressorFinder' to the STATICFILES_FINDERS setting.
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 221, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 59, in render
+    return mark_safe(self._process_template(self.template.render, context, request))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django_jinja/backend.py", line 105, in _process_template
+    return handler(context)
+           ^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/home/dmoj/online-judge/templates/home.html", line 1, in top-level template code
+    {% extends "blog/list.html" %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/online-judge/templates/blog/list.html", line 1, in top-level template code
+    {% extends "base.html" %}
+  File "/home/dmoj/online-judge/templates/base.html", line 35, in top-level template code
+    {% compress css %}
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 83, in _compress_normal
+    return self._compress(kind, mode, name, caller, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/contrib/jinja2ext.py", line 89, in _compress
+    return self.render_compressed(context, kind, mode, name, forced=forced)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 118, in render_compressed
+    compressor = self.get_compressor(context, kind, log, verbosity)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 40, in get_compressor
+    cls = self.compressor_cls(kind)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/templatetags/compress.py", line 37, in compressor_cls
+    return get_class(self.compressors.get(kind), exception=ImproperlyConfigured)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/__init__.py", line 15, in get_class
+    return getattr(__import__(mod_name, {}, {}, [str("")]), class_name)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/css.py", line 1, in <module>
+    from compressor.base import Compressor, SOURCE_HUNK, SOURCE_FILE
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/base.py", line 21, in <module>
+    from compressor.utils import get_class, get_mod_func, staticfiles
+  File "/home/dmoj/venv/lib/python3.12/site-packages/compressor/utils/staticfiles.py", line 11, in <module>
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: When using Django Compressor together with staticfiles, please add 'compressor.finders.CompressorFinder' to the STATICFILES_FINDERS setting.
+Internal Server Error: /accounts/register/
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/views/decorators/debug.py", line 143, in sensitive_post_parameters_wrapper
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/registration/views.py", line 53, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/views/generic/base.py", line 145, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/views/generic/edit.py", line 151, in post
+    return self.form_valid(form)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/registration/views.py", line 56, in form_valid
+    new_user = self.register(form)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/online-judge/judge/views/register.py", line 70, in register
+    user = super(RegistrationView, self).register(form)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/registration/backends/default/views.py", line 96, in register
+    new_user = self.registration_profile.objects.create_inactive_user(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/registration/models.py", line 183, in create_inactive_user
+    with transaction.atomic():
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/db/transaction.py", line 307, in __exit__
+    connection.set_autocommit(True)
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/db/backends/base/base.py", line 491, in set_autocommit
+    self.run_and_clear_commit_hooks()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/db/backends/base/base.py", line 769, in run_and_clear_commit_hooks
+    func()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/registration/models.py", line 191, in <lambda>
+    lambda: registration_profile.send_activation_email(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/registration/models.py", line 456, in send_activation_email
+    email_message.send()
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/mail/message.py", line 358, in send
+    return self.get_connection(fail_silently).send_messages([self])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/mail/backends/smtp.py", line 148, in send_messages
+    new_conn_created = self.open()
+                       ^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/mail/backends/smtp.py", line 94, in open
+    self._partial_connection = self.connection_class(
+                               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 341, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/smtplib.py", line 312, in _get_socket
+    return socket.create_connection((host, port), timeout,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+Invalid HTTP_HOST header: '127.0.0.1:8080'. You may need to add '127.0.0.1' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '127.0.0.1:8080'. You may need to add '127.0.0.1' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: '127.0.0.1:8080'. You may need to add '127.0.0.1' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '127.0.0.1:8080'. You may need to add '127.0.0.1' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'oj.dungviet224.site'. You may need to add 'oj.dungviet224.site' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'oj.dungviet224.site'. You may need to add 'oj.dungviet224.site' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'oj.dungviet224.site'. You may need to add 'oj.dungviet224.site' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'oj.dungviet224.site'. You may need to add 'oj.dungviet224.site' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'oj.dungviet224.site'. You may need to add 'oj.dungviet224.site' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'oj.dungviet224.site'. You may need to add 'oj.dungviet224.site' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'oj.dungviet224.site'. You may need to add 'oj.dungviet224.site' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'oj.dungviet224.site'. You may need to add 'oj.dungviet224.site' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/utils/deprecation.py", line 308, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/dmoj/venv/lib/python3.12/site-packages/django/http/request.py", line 206, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '180.93.106.49'. You may need to add '180.93.106.49' to ALLOWED_HOSTS.
