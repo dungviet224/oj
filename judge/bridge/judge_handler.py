@@ -179,7 +179,8 @@ class JudgeHandler(ZlibPacketHandler):
         self._connected()
 
     def can_judge(self, problem, executor, judge_id=None):
-        return problem in self.problems and executor in self.executors and  \
+        executor_match = executor in self.executors or executor.upper() in self.executors
+        return problem in self.problems and executor_match and  \
             ((not judge_id and not self.is_disabled) or self.name == judge_id)
 
     @property
@@ -358,17 +359,19 @@ class JudgeHandler(ZlibPacketHandler):
         self.judges.update_problems(self, problems, problem_ids)
 
     def update_runtimes(self):
-        self.judge.runtimes.set(
-            Language.objects.filter(key__in=list(self.executors.keys())).values_list('id', flat=True),
-        )
+        executor_keys = {k.lower(): k for k in self.executors.keys()}
+        langs = list(Language.objects.all())
+        matched_languages = [lang for lang in langs if lang.key.lower() in executor_keys]
+        self.judge.runtimes.set([lang.id for lang in matched_languages])
 
         RuntimeVersion.objects.filter(judge=self.judge).delete()
         versions = []
-        for lang in self.judge.runtimes.all():
+        for lang in matched_languages:
+            executor_key = executor_keys[lang.key.lower()]
             versions += [
                 RuntimeVersion(language=lang, name=name, version='.'.join(map(str, version)),
                                priority=idx, judge=self.judge)
-                for idx, (name, version) in enumerate(self.executors[lang.key])
+                for idx, (name, version) in enumerate(self.executors[executor_key])
             ]
         RuntimeVersion.objects.bulk_create(versions)
 

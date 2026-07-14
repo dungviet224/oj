@@ -44,7 +44,7 @@ let messageId = Date.now();
  */
 const messagesCatchUp = (client) => {
   messages.forEach((message) => {
-    if (message.id > client.lastMessage) {
+    if (message.id >= client.lastMessage) {
       client.gotMessage(message);
     }
   });

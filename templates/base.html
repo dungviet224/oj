@@ -106,7 +106,7 @@
         </script>
         <script src="{{ static('notification.js') }}"></script>
     {% endif %}
-    {% if EVENT_LAST_MSG %}
+    {% if EVENT_DAEMON_USE %}
         <script>
             window.event_dispatcher = new WSEventDispatcher(
                 '{{ EVENT_DAEMON_LOCATION }}',

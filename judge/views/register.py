@@ -88,7 +88,11 @@ class RegistrationView(OldRegistrationView):
         # (sending emails can cause error, resulting in an unclean database)
         # See https://github.com/macropin/django-registration/blob/v2.9/registration/models.py#L188-L193
 
-        user = super(RegistrationView, self).register(form)
+        from registration.models import RegistrationProfile
+        user = form.save(commit=False)
+        user.is_active = True
+        user.save()
+        RegistrationProfile.objects.create_profile(user)
         profile, _ = Profile.objects.get_or_create(user=user, defaults={
             'language': Language.get_default_language(),
         })
