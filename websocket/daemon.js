@@ -17,11 +17,7 @@ if (typeof String.prototype.startsWith != 'function') {
     };
 }
 
-messages.catch_up = function (client) {
-    this.each(function (message) {
-        if (message.id > client.last_msg)
-            client.got_message(message);
-    });
+
 };
 
 messages.post = function (channel, message) {

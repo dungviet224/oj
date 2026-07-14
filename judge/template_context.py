@@ -47,7 +47,6 @@ def comet_location(request):
         websocket = settings.EVENT_DAEMON_GET
         poll = settings.EVENT_DAEMON_POLL
     return {'EVENT_DAEMON_LOCATION': websocket,
-            'EVENT_DAEMON_POLL_LOCATION': poll}
 
 
 def __nav_tab(path):

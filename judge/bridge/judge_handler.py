@@ -179,7 +179,8 @@ class JudgeHandler(ZlibPacketHandler):
         self._connected()
 
     def can_judge(self, problem, executor, judge_id=None):
-        return problem in self.problems and executor in self.executors and  \
+        executor_match = executor in self.executors or executor.upper() in self.executors
+        return problem in self.problems and executor_match and  \
             ((not judge_id and not self.is_disabled) or self.name == judge_id)
 
     @property
@@ -332,6 +333,30 @@ class JudgeHandler(ZlibPacketHandler):
 
         self.judge.problems.set(Problem.objects.filter(code__in=list(self.problems.keys())))
         json_log.info(self._make_json_log(action='update-problems', count=len(self.problems)))
+
+    def update_runtimes(self):
+        executor_keys = {k.lower(): k for k in self.executors.keys()}
+        langs = list(Language.objects.all())
+        matched_languages = [lang for lang in langs if lang.key.lower() in executor_keys]
+        self.judge.runtimes.set([lang.id for lang in matched_languages])
+
+        RuntimeVersion.objects.filter(judge=self.judge).delete()
+        versions = []
+        for lang in matched_languages:
+            executor_key = executor_keys[lang.key.lower()]
+            versions += [
+                RuntimeVersion(language=lang, name=name, version='.'.join(map(str, version)),
+                               priority=idx, judge=self.judge)
+                for idx, (name, version) in enumerate(self.executors[executor_key])
+            ]
+        RuntimeVersion.objects.bulk_create(versions)
+
+    def on_executors(self, packet):
+        logger.info('%s: Updating runtimes', self.name)
+        self.executors = packet['executors']
+        self.update_runtimes()
+        logger.info('%s: Updated runtimes', self.name)
+        json_log.info(self._make_json_log(action='update-executors', executors=list(self.executors.keys())))
 
     def on_grading_begin(self, packet):
         logger.info('%s: Grading has begun on: %s', self.name, packet['submission-id'])

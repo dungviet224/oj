@@ -83,6 +83,7 @@
         </script>
     {% endcompress %}
     {% block js_media %}{% endblock %}
+
     {% if request.in_contest %}
         <script>$(function () {
             count_down($("#contest-time-remaining"));

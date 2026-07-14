@@ -67,7 +67,6 @@ class RegistrationView(OldRegistrationView):
         return super(RegistrationView, self).get_context_data(**kwargs)
 
     def register(self, form):
-        user = super(RegistrationView, self).register(form)
         profile, _ = Profile.objects.get_or_create(user=user, defaults={
             'language': Language.get_default_language(),
         })
